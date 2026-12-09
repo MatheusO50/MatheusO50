@@ -12,6 +12,6 @@
 [![My Skills](https://skillicons.dev/icons?i=vscode,linux,postgres,postman,git,github)](https://skillicons.dev)<br><br>
 
 ## 📫 Contato
-[]([https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge&link=mailto%3Amatheuso_250%40hotmail.com](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge&link=malito%3Amatheuso_250%40hotmail.com
+[![Gmail Badge](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge&link=mailto%3Amatheuso_250%40hotmail.com](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge&link=malito%3Amatheuso_250%40hotmail.com
 ))
 
