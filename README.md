@@ -12,4 +12,4 @@
 [![My Skills](https://skillicons.dev/icons?i=vscode,linux,postgres,postman,git,github)](https://skillicons.dev)<br><br>
 
 ## 📫 Contato
-[![Gmail Badge](https://img.shields.io/badge/-{SeuEmail}-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:{SeuEmail})](mailto:{SeuEmail})
+[![Email Badge](https://img.shields.io/badge/-matheuso_250@hotmail-006bed?style=flat-square&link=mailto:matheuso_250@hotmail)](mailto:matheuso_250@hotmail.com)
