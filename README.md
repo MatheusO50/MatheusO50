@@ -1,10 +1,16 @@
-## Olá, eu sou o Matheus 👋
+<h1 align="center">👋 Olá, eu sou Matheus</h1>
 
-💻 Estudante de Análise e Desenvolvimento de Sistema (ADS). Tenho Interesse em desenvolvimento back-end
+<p align="center">
+  💻 Estudante de Programação | 📚 Apaixonado por Tecnologia
+</p><br><br>
 
-### 👨‍💻 Stack
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="60" height="60"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="60" height="60"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="60" height="60"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" width="60" height="60"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" width="60" height="60"/>  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="60" height="60" />  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="60" height="60"/>
-          
-          
+## 🚀 Linguagens de Programação
+[![My Skills](https://skillicons.dev/icons?i=cs,python,c)](https://skillicons.dev)<br><br>
+
+## 🛠️ Ferramentas e Tecnologias
+[![My Skills](https://skillicons.dev/icons?i=vscode,linux,postgres,postman,git,github)](https://skillicons.dev)<br><br>
+
+## 📫 Contato
+https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge&link=mailto%3Amatheuso_250%40hotmail.com
 
