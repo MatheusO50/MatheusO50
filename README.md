@@ -6,10 +6,10 @@
 
 
 ## 🚀 Linguagens de Programação
-[![My Skills](https://skillicons.dev/icons?i=cs,python,c)](https://skillicons.dev)<br><br>
+[![My Skills](https://skillicons.dev/icons?i=cs,c,python)](https://skillicons.dev)<br><br>
 
 ## 🛠️ Ferramentas e Tecnologias
-[![My Skills](https://skillicons.dev/icons?i=vscode,linux,postgres,postman,git,github)](https://skillicons.dev)<br><br>
+[![My Skills](https://skillicons.dev/icons?i=vscode,dotnet,linux,postgres,postman,git,github)](https://skillicons.dev)<br><br>
 
 ## 📫 Contato
 [![Contact](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge)](mailto:matheuso_250@hotmail.com)
