@@ -13,3 +13,5 @@
 
 ## 📫 Contato
 [![Contact](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge)](mailto:matheuso_250@hotmail.com)
+
+![Profile views](https://counter.kuber.studio/Matheus/hacker/count.svg)
