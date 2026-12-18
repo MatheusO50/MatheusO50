@@ -14,4 +14,4 @@
 ## 📫 Contato
 [![Contact](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge)](mailto:matheuso_250@hotmail.com)
 
-![GitHub Views](https://gitviews.com/user/remvze.svg?style=modern)
+![Profile views](https://counter.kuber.studio/Matheus/dark/count.svg)
