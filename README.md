@@ -13,5 +13,4 @@
 
 ## 📫 Contato
 [![Contact](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge)](mailto:matheuso_250@hotmail.com)
-
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMatheusO50&countColor=%230e7490)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FMatheusO50&countColor=%231e90ff)
