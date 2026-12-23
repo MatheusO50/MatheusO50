@@ -13,6 +13,9 @@
 
 ## 📫 Contato
 [![Contact](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge)](mailto:matheuso_250@hotmail.com)
+![Static Badge](https://img.shields.io/badge/CONTACT-EMAIL-blue?style=for-the-badge&link=mailto%3Amatheuso_250%40hotmail.com)
+
+
 
 ##
 
