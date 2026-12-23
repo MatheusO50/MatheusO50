@@ -42,6 +42,6 @@
 
 ###
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusO50&layout=compact&theme=dark&show_icons=true)]
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusO50&layout=compact&theme=dark&show_icons=true)
 
 ###
