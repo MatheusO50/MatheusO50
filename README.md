@@ -42,9 +42,6 @@
 
 ###
 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/MatheusO50/MatheusO50/languages-output/languages.svg" height="150" alt="languages graph" />
-</div>
-
+[![Anurag's github stats](https://github-readme-stats.vercel.app/api?MatheusO50=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
 
 ###
