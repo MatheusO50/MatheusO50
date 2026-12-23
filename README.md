@@ -43,7 +43,7 @@
 ###
 
 <div data-importer="stats" align="left">
-  <img src="https://raw.githubusercontent.com/MatheusO50/MatheusO50/languages-output/languages.svg" height="150" alt="languages graph" />
+  <img src="https://vercel.app" height="150" alt="languages graph" />
 </div>
 
 ###
