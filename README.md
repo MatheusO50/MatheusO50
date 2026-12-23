@@ -42,7 +42,11 @@
 
 ###
 
-[![MatheusO50](https://gh-stats.com/api/MatheusO50?theme=onyx&widgets=languages%2Cname)](https://gh-stats.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-used-languages.vercel.app/MatheusO50?theme=dark">
+  <img alt="Most Used Languages'" src="https://github-used-languages.vercel.app/MatheusO50">
+</picture>
+
 
 ###
 
