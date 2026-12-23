@@ -42,9 +42,7 @@
 
 ###
 
-<div data-importer="stats" align="left">
-  <img src="https://raw.githubusercontent.com/MatheusO50/MatheusO50/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+[![MatheusO50](https://gh-stats.com/api/MatheusO50?theme=onyx&widgets=languages%2Cname)](https://gh-stats.com)
 
 ###
 
