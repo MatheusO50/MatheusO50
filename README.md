@@ -41,6 +41,6 @@
 [![Contact](https://img.shields.io/badge/Contact-Email-blue?style=for-the-badge)](mailto:matheuso_250@hotmail.com)
 
 ###
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusO50&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusO50&layout=compact)](https://github.com/anuraghazra/github-readme-stats&theme=dark&show_icons=true)
 
 ###
