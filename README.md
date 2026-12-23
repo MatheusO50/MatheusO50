@@ -42,9 +42,8 @@
 
 ###
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-used-languages.vercel.app/MatheusO50?theme=dark">
-  <img alt="Most Used Languages'" src="https://github-used-languages.vercel.app/MatheusO50">
-</picture>
+<div data-importer="stats" align="left">
+  <img src="https://raw.githubusercontent.com/MatheusO50/MatheusO50/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+</div>
 
 ###
