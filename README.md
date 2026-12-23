@@ -42,6 +42,6 @@
 
 ###
 
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?MatheusO50=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
+[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=MatheusO50)](https://github.com/anuraghazra/github-readme-stats)
 
 ###
