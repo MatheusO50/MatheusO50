@@ -43,8 +43,8 @@
 ###
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-used-languages.vercel.app/MatheusO50?theme=dark">
-  <img alt="Most Used Languages'" src="https://github-used-languages.vercel.app/MatheusO50">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-used-languages.vercel.app/v2/MatheusO50?theme=dark">
+  <img alt="Most Used Languages'" src="https://github-used-languages.vercel.app/v2/MatheusO50">
 </picture>
 
 
